@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+    <main>
+
+        <div class="login">
+            <h2>Welcome Back</h2>
+            <p class="head">Login to <span>FinTrack</span></p>
+
+            <div class="id">
+                <p>Username</p>
+                <input type="user" placeholder="Enter Username">
+                <p>Password</p>
+                <input type="passwor" placeholder="Enter Password">
+            </div>
+
+            <button id="log-btn">Login</button>
+            <div class="register">
+                <p>Don't have an account? <span id="link-reg">Register here</span></p>
+            </div>
+        </div>
+
+
+        <div class="signup">
+            <h2>Create Account</h2>
+            <p class="head">Join <span>FinTrack</span></p>
+
+            <div class="id">
+                <p>Username</p>
+                <input type="user" placeholder="Enter Username">
+                <p>Password</p>
+                <input type="passwor" placeholder="Enter Password">
+            </div>
+
+            <button id="reg-btn">Register</button>
+            <div class="loginn">
+                <p>Already have an account? <span id="link-log">Login here</span></p>
+            </div>
+        </div>
+
+
+        <div class="dashboard">
+
+            <header class="dash-header">
+                <div class="brand">
+                    <h2>FinTrack </h2>
+                    <p>Enterprise Finance</p>
+                </div>
+
+                <nav class="dash-nav">
+                    <a href="#" class="nav-link active">Dashboard</a>
+                    <a href="#" class="nav-link">Settings</a>
+                </nav>
+
+                <div class="dash-actions">
+                    <button id="add-tx-btn">+ Add Transaction <div class="expend"></div>
+                    </button>
+                    <button id="logout-btn">Logout</button>
+                </div>
+            </header>
+
+            <section class="overview">
+                <h1>Financial Overview</h1>
+                <p class="sub">Real-time tracking application</p>
+
+                <div class="cards">
+                    <div class="card">
+                        <p class="card-label">Current Balance</p>
+                        <h3 id="balance">$0.00</h3>
+                    </div>
+                    <div class="card">
+                        <p class="card-label">Total Income</p>
+                        <h3 id="total-income" class="positive">$0.00</h3>
+                    </div>
+                    <div class="card">
+                        <p class="card-label">Total Expense</p>
+                        <h3 id="total-expense" class="negative">$0.00</h3>
+                    </div>
+                    <div class="card">
+                        <p class="card-label">Total Transactions</p>
+                        <h3 id="total-count">0</h3>
+                    </div>
+                </div>
+            </section>
+
+            <section class="chart-section">
+                <h3>Cash Flow Analysis</h3>
+                <canvas id="cashChart"></canvas>
+            </section>
+            <section class="transactions-section">
+                <div class="section-header">
+                    <h3>All Transactions</h3>
+                    <select id="filter-type">
+                        <option value="all">All Types</option>
+                        <option value="income">Income Only</option>
+                        <option value="expense">Expense Only</option>
+                    </select>
+                </div>
+
+                <table id="transactions-table">
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Description</th>
+                            <th>Category</th>
+                            <th>Amount</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                </table>
+            </section>
+
+        </div>
+    </main>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,249 @@
+*{
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: rgb(104, 134, 148);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login{
+    padding: 10px;
+    height: 210px;
+    width: 250px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgb(78, 76, 76);
+}
+.head span{
+    color: rgb(0, 132, 255);
+}
+.id input{
+    width: 200px;
+    font-size: 0.7rem;
+    outline: none;
+}
+
+#log-btn{
+    padding: 3px;
+    font-size: 0.7rem;
+    border-radius: 3px;
+    outline: none;
+    background-color: rgb(89, 89, 226);
+    color: white;
+    border: 0;
+}
+.register{
+    font-size: 0.6rem;
+}
+.register span{
+    color: rgb(37, 58, 175);
+}
+
+.signup{
+    
+    padding: 10px;
+    height: 210px;
+    width: 250px;
+    background-color: white;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgb(78, 76, 76);
+}
+.head span{
+    color: rgb(0, 132, 255);
+}
+.id input{
+    width: 200px;
+    font-size: 0.7rem;
+    outline: none;
+}
+
+#reg-btn{
+    padding: 3px;
+    font-size: 0.7rem;
+    border-radius: 3px;
+    outline: none;
+    background-color: rgb(21, 108, 114);
+    color: white;
+    border: 0;
+}
+.loginn{
+    font-size: 0.6rem;
+}
+.loginn span{
+    color: rgb(37, 58, 175);
+}
+.dashboard{
+    height: 100%;
+    width: 100%;
+    background-color: #f4f6f8;
+    display: none;
+    flex-direction: column;
+    overflow-y: auto;
+    
+    
+}
+.dash-header{
+    
+    background-color: white;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 15px 30px;
+    box-shadow: 0 2px 6px rgb(78, 76, 76, 0.2);
+}
+.brand h2{
+    font-size: 1.1rem;
+}
+
+.brand p{
+    font-size: 0.65rem;
+    color: gray;
+}
+.dash-nav{
+    display: flex;
+    gap: 20px;
+}
+.nav-link{
+    text-decoration: none;
+    color: gray;
+    font-size: 0.85rem;
+}
+.nav-link.active{
+    color: rgb(0, 132, 255);
+    font-weight: bold;
+}
+.dash-actions{
+    display: flex;
+    gap: 10px;
+}
+.dash-actions button{
+    padding: 6px 12px;
+    font-size: 0.75rem;
+    border-radius: 5px;
+    border: 0;
+    cursor: pointer;
+    color: white;
+}
+#add-tx-btn{
+    background-color: rgb(89, 89, 226);
+}
+.expend{
+
+ 
+}
+.expend button{
+    color: black;
+}
+#logout-btn{
+    background-color: rgb(21, 108, 114);
+}
+
+
+.overview{
+    padding: 25px 30px;
+}
+.overview h1{
+    font-size: 1.4rem;
+}
+.overview .sub{
+    font-size: 0.8rem;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.card{
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgb(78, 76, 76, 0.15);
+}
+.card-label{
+    font-size: 0.7rem;
+    color: gray;
+    margin-bottom: 5px;
+}
+.card h3{
+    font-size: 1.3rem;
+}
+.card h3.positive{
+    color: rgb(21, 150, 90);
+}
+.card h3.negative{
+    color: rgb(220, 60, 60);
+}
+.chart-section{
+    padding: 30px;
+}
+.transactions-section{
+    margin: 0 30px 30px 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgb(78, 76, 76, 0.15);
+}
+.section-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.section-header h3{
+    font-size: 1rem;
+}
+#filter-type{
+    font-size: 0.75rem;
+    padding: 4px 8px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+#transactions-table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.8rem;
+}
+#transactions-table th{
+    text-align: left;
+    padding: 8px;
+    background-color: #f0f2f4;
+    color: gray;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+}
+#transactions-table td{
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+#transactions-table tbody tr:hover{
+    background-color: #f9f9f9;
+}
+
+/* Responsive: shrink cards on small screens */
+@media (max-width: 700px){
+    .cards{
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
